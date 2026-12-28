@@ -507,6 +507,7 @@
     <p class="label">Stack</p>
     <div class="stack-icons">
       <i class="devicon-typescript-plain" title="TypeScript"></i>
+      <i class="devicon-python-plain" title="Python"></i>
       <i class="devicon-nextjs-plain" title="Next.js"></i>
       <i class="devicon-react-original" title="React"></i>
       <i class="devicon-nodejs-plain" title="Node.js"></i>
@@ -526,20 +527,20 @@
   <hr>
 
   <section class="projects">
-    <p class="label">Projects</p>
+    <p class="label">Featured projects</p>
     <div class="project-list">
 
-      <!-- Routr -->
-      <details class="card">
+      <!-- Hazier -->
+      <details class="card" open>
         <summary class="card-header">
           <div class="card-header-left">
-            <p class="card-name">Routr</p>
-            <p class="card-stack">Next.js · TypeScript · Duffel API · Upstash Redis · Vercel</p>
+            <p class="card-name">Hazier</p>
+            <p class="card-stack">Python · TypeScript · MapLibre · deck.gl · GitHub Actions</p>
           </div>
           <div class="card-header-right">
             <div class="card-links-inline">
-              <a href="https://routr-rosy.vercel.app" target="_blank" rel="noopener noreferrer" onclick="event.stopPropagation()">Live ↗</a>
-              <a href="https://github.com/DavidSerret/routr" target="_blank" rel="noopener noreferrer" onclick="event.stopPropagation()">Repo ↗</a>
+              <a href="https://davidserret.github.io/Hazier/" target="_blank" rel="noopener noreferrer" onclick="event.stopPropagation()">Live ↗</a>
+              <a href="https://github.com/DavidSerret/Hazier" target="_blank" rel="noopener noreferrer" onclick="event.stopPropagation()">Repo ↗</a>
             </div>
             <svg class="chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg>
           </div>
@@ -547,33 +548,31 @@
         <div class="card-body">
           <div class="card-inner">
             <div class="card-screenshot">
-              <img src="screenshots/routr-landing.png" alt="Routr"
-                   onerror="this.parentElement.innerHTML='<div class=\'screenshot-ph\'><svg viewBox=\'0 0 24 24\' fill=\'none\' stroke=\'currentColor\' stroke-width=\'1.5\'><rect x=\'3\' y=\'3\' width=\'18\' height=\'18\' rx=\'2\'/><circle cx=\'8.5\' cy=\'8.5\' r=\'1.5\'/><polyline points=\'21 15 16 10 5 21\'/></svg><span>routr-landing.png</span></div>'">
+              <img src="screenshots/hazier.jpg" alt="Hazier map: satellite fire detections and the smoke they release over the next 72 hours">
             </div>
             <div class="card-desc-area">
-              <p class="card-desc">Flight search reimagined — built on live data from the Duffel API.</p>
+              <p class="card-desc">Forecasts when smoke from fires in Sumatra and Borneo will reach eight areas of Malaysia and Singapore, and which provinces it comes from.</p>
               <div class="card-features">
-                <div class="card-feature"><span class="fi">✦</span><span>Multi-airport search across origins and destinations simultaneously</span></div>
-                <div class="card-feature"><span class="fi">✦</span><span>Price calendar to shift dates and find cheaper fares</span></div>
-                <div class="card-feature"><span class="fi">✦</span><span>Advanced filters: stops, layover duration, cabin class, airlines</span></div>
-                <div class="card-feature"><span class="fi">✦</span><span>Redis caching to reduce latency and API cost</span></div>
+                <div class="card-feature"><span class="fi">✦</span><span>Combines NASA FIRMS fire detections, ECMWF winds and Copernicus (CAMS) air quality data</span></div>
+                <div class="card-feature"><span class="fi">✦</span><span>Particle trajectory model written from scratch, looking 72 hours ahead</span></div>
+                <div class="card-feature"><span class="fi">✦</span><span>Runs and publishes itself several times a day with GitHub Actions</span></div>
               </div>
             </div>
           </div>
         </div>
       </details>
 
-      <!-- Checklist Bot -->
-      <details class="card">
+      <!-- RAG Engine -->
+      <details class="card" open>
         <summary class="card-header">
           <div class="card-header-left">
-            <p class="card-name">Checklist Bot</p>
-            <p class="card-stack">Next.js · NextAuth · Supabase · Tailwind · Python</p>
+            <p class="card-name">RAG Engine</p>
+            <p class="card-stack">Next.js · TypeScript · Supabase/pgvector · Cohere</p>
           </div>
           <div class="card-header-right">
             <div class="card-links-inline">
-              <a href="https://checklist-bot-production-2df8.up.railway.app/" target="_blank" rel="noopener noreferrer" onclick="event.stopPropagation()">Live ↗</a>
-              <a href="https://github.com/DavidSerret/discord-bot" target="_blank" rel="noopener noreferrer" onclick="event.stopPropagation()">Repo ↗</a>
+              <a href="https://rag-engine-gamma.vercel.app" target="_blank" rel="noopener noreferrer" onclick="event.stopPropagation()">Live ↗</a>
+              <a href="https://github.com/DavidSerret/rag-engine" target="_blank" rel="noopener noreferrer" onclick="event.stopPropagation()">Repo ↗</a>
             </div>
             <svg class="chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg>
           </div>
@@ -581,33 +580,31 @@
         <div class="card-body">
           <div class="card-inner">
             <div class="card-screenshot">
-              <img src="screenshots/checklist-bot.png" alt="Checklist Bot"
-                   onerror="this.parentElement.innerHTML='<div class=\'screenshot-ph\'><svg viewBox=\'0 0 24 24\' fill=\'none\' stroke=\'currentColor\' stroke-width=\'1.5\'><rect x=\'3\' y=\'3\' width=\'18\' height=\'18\' rx=\'2\'/><circle cx=\'8.5\' cy=\'8.5\' r=\'1.5\'/><polyline points=\'21 15 16 10 5 21\'/></svg><span>checklist-bot.png</span></div>'">
+              <img src="screenshots/rag-engine.png" alt="RAG Engine chat interface">
             </div>
             <div class="card-desc-area">
-              <p class="card-desc">Task management web app for Discord server teams.</p>
+              <p class="card-desc">Ask questions about your own documents and get answers that cite the exact passage they come from.</p>
               <div class="card-features">
-                <div class="card-feature"><span class="fi">✦</span><span>Discord OAuth sign-in via NextAuth</span></div>
-                <div class="card-feature"><span class="fi">✦</span><span>Hierarchical structure: projects → sections → subsections → tasks</span></div>
-                <div class="card-feature"><span class="fi">✦</span><span>Real-time progress tracking and sprint support</span></div>
-                <div class="card-feature"><span class="fi">✦</span><span>Companion Python bot for in-channel task management</span></div>
+                <div class="card-feature"><span class="fi">✦</span><span>Two-step retrieval: vector search first, then reranking of the best matches</span></div>
+                <div class="card-feature"><span class="fi">✦</span><span>Reads PDF, Word, Markdown and plain text</span></div>
+                <div class="card-feature"><span class="fi">✦</span><span>Chunking, retrieval and prompting built without a RAG framework</span></div>
               </div>
             </div>
           </div>
         </div>
       </details>
 
-      <!-- Strikepool -->
-      <details class="card">
+      <!-- SiniMaps -->
+      <details class="card" open>
         <summary class="card-header">
           <div class="card-header-left">
-            <p class="card-name">Strikepool</p>
-            <p class="card-stack">Next.js · TypeScript · Supabase · Tailwind · Resend</p>
+            <p class="card-name">SiniMaps</p>
+            <p class="card-stack">React · TypeScript · Google Maps · Supabase · PWA</p>
           </div>
           <div class="card-header-right">
             <div class="card-links-inline">
-              <a href="https://strikepool.vercel.app/" target="_blank" rel="noopener noreferrer" onclick="event.stopPropagation()">Live ↗</a>
-              <a href="https://github.com/DavidSerret/strikepool" target="_blank" rel="noopener noreferrer" onclick="event.stopPropagation()">Repo ↗</a>
+              <a href="https://davidserret.github.io/sinimaps/" target="_blank" rel="noopener noreferrer" onclick="event.stopPropagation()">Live ↗</a>
+              <a href="https://github.com/DavidSerret/sinimaps" target="_blank" rel="noopener noreferrer" onclick="event.stopPropagation()">Repo ↗</a>
             </div>
             <svg class="chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg>
           </div>
@@ -615,32 +612,46 @@
         <div class="card-body">
           <div class="card-inner">
             <div class="card-screenshot">
-              <img src="screenshots/strikepool.png" alt="Strikepool"
-                   onerror="this.parentElement.innerHTML='<div class=\'screenshot-ph\'><svg viewBox=\'0 0 24 24\' fill=\'none\' stroke=\'currentColor\' stroke-width=\'1.5\'><rect x=\'3\' y=\'3\' width=\'18\' height=\'18\' rx=\'2\'/><circle cx=\'8.5\' cy=\'8.5\' r=\'1.5\'/><polyline points=\'21 15 16 10 5 21\'/></svg><span>strikepool.png</span></div>'">
+              <div class="screenshot-ph">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1" style="width:48px;height:48px;color:var(--accent);opacity:0.5">
+                  <path d="M12 21s-7-6.2-7-11a7 7 0 0 1 14 0c0 4.8-7 11-7 11z"/><circle cx="12" cy="10" r="2.5"/>
+                </svg>
+                <span style="margin-top:0.5rem">Maps · Offline · Sync</span>
+              </div>
             </div>
             <div class="card-desc-area">
-              <p class="card-desc">Real client project — table reservation system for a billiard bar in Terrassa.</p>
+              <p class="card-desc">A personal travel map: save places, organise them and find them again, even without a connection.</p>
               <div class="card-features">
-                <div class="card-feature"><span class="fi">✦</span><span>Real-time availability via Supabase Realtime</span></div>
-                <div class="card-feature"><span class="fi">✦</span><span>Email confirmations and 1h reminders via Resend</span></div>
-                <div class="card-feature"><span class="fi">✦</span><span>Protected admin panel with weekly calendar and time blocking</span></div>
+                <div class="card-feature"><span class="fi">✦</span><span>Installable and usable offline, with data stored on the device</span></div>
+                <div class="card-feature"><span class="fi">✦</span><span>Optional sign-in that syncs places between devices</span></div>
+                <div class="card-feature"><span class="fi">✦</span><span>Imports saved lists from Google Takeout</span></div>
+                <div class="card-feature"><span class="fi">✦</span><span>More than 400 automated tests, run before every deployment</span></div>
               </div>
             </div>
           </div>
         </div>
       </details>
 
-      <!-- Happinest -->
+    </div>
+  </section>
+
+  <hr>
+
+  <section class="projects">
+    <p class="label">More projects</p>
+    <div class="project-list">
+
+      <!-- HPO Analyzer -->
       <details class="card">
         <summary class="card-header">
           <div class="card-header-left">
-            <p class="card-name">Happinest</p>
-            <p class="card-stack">Laravel · PHP · MySQL · Blade</p>
+            <p class="card-name">HPO Analyzer</p>
+            <p class="card-stack">C# · Avalonia · .NET · Danfoss</p>
           </div>
           <div class="card-header-right">
             <div class="card-links-inline">
-              <a href="https://happinest.fly.dev/" target="_blank" rel="noopener noreferrer" onclick="event.stopPropagation()">Live ↗</a>
-              <a href="https://github.com/DavidSerret/Pet-Shelter" target="_blank" rel="noopener noreferrer" onclick="event.stopPropagation()">Repo ↗</a>
+              <a href="https://github.com/DavidSerret/HPO/releases" target="_blank" rel="noopener noreferrer" onclick="event.stopPropagation()">Download ↓</a>
+              <a href="https://github.com/DavidSerret/HPO" target="_blank" rel="noopener noreferrer" onclick="event.stopPropagation()">Repo ↗</a>
             </div>
             <svg class="chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg>
           </div>
@@ -648,15 +659,15 @@
         <div class="card-body">
           <div class="card-inner">
             <div class="card-screenshot">
-              <img src="screenshots/happinest.png" alt="Happinest"
-                   onerror="this.parentElement.innerHTML='<div class=\'screenshot-ph\'><svg viewBox=\'0 0 24 24\' fill=\'none\' stroke=\'currentColor\' stroke-width=\'1.5\'><rect x=\'3\' y=\'3\' width=\'18\' height=\'18\' rx=\'2\'/><circle cx=\'8.5\' cy=\'8.5\' r=\'1.5\'/><polyline points=\'21 15 16 10 5 21\'/></svg><span>happinest.png</span></div>'">
+              <img src="screenshots/hpo-optimizer.png" alt="HPO Analyzer"
+                   onerror="this.parentElement.innerHTML='<div class=\'screenshot-ph\'><svg viewBox=\'0 0 24 24\' fill=\'none\' stroke=\'currentColor\' stroke-width=\'1.5\'><rect x=\'3\' y=\'3\' width=\'18\' height=\'18\' rx=\'2\'/><circle cx=\'8.5\' cy=\'8.5\' r=\'1.5\'/><polyline points=\'21 15 16 10 5 21\'/></svg><span>hpo-optimizer.png</span></div>'">
             </div>
             <div class="card-desc-area">
-              <p class="card-desc">Web platform for animal shelters — built to help animals find homes faster.</p>
+              <p class="card-desc">Team project at SDU, in collaboration with Danfoss: a desktop tool to optimize industrial heat production.</p>
               <div class="card-features">
-                <div class="card-feature"><span class="fi">✦</span><span>Adoption listings with photos, status and request flow</span></div>
-                <div class="card-feature"><span class="fi">✦</span><span>Volunteer coordination and foster family management</span></div>
-                <div class="card-feature"><span class="fi">✦</span><span>Blog covering pet care, adoption stories and animal welfare</span></div>
+                <div class="card-feature"><span class="fi">✦</span><span>Multi-parameter optimization: cost, CO₂ emissions, fuel efficiency</span></div>
+                <div class="card-feature"><span class="fi">✦</span><span>Winter / summer scenarios with configurable production units</span></div>
+                <div class="card-feature"><span class="fi">✦</span><span>Interactive charts with zoom, auto-scale and CSV export</span></div>
               </div>
             </div>
           </div>
@@ -691,7 +702,7 @@
               </div>
             </div>
             <div class="card-desc-area">
-              <p class="card-desc">Smart office platform for height-adjustable desks — web + embedded + AI.</p>
+              <p class="card-desc">Team project at SDU: a smart office platform for height-adjustable desks, with web, embedded and AI parts.</p>
               <div class="card-features">
                 <div class="card-feature"><span class="fi">✦</span><span>Real-time desk height control and user session tracking</span></div>
                 <div class="card-feature"><span class="fi">✦</span><span>AI posture analyzer via Python + MediaPipe</span></div>
@@ -703,17 +714,17 @@
         </div>
       </details>
 
-      <!-- HPO Analyzer -->
+      <!-- Routr -->
       <details class="card">
         <summary class="card-header">
           <div class="card-header-left">
-            <p class="card-name">HPO Analyzer</p>
-            <p class="card-stack">C# · Avalonia · .NET · Danfoss</p>
+            <p class="card-name">Routr</p>
+            <p class="card-stack">Next.js · TypeScript · Duffel API · Upstash Redis · Vercel</p>
           </div>
           <div class="card-header-right">
             <div class="card-links-inline">
-              <a href="https://github.com/DavidSerret/HPO/releases" target="_blank" rel="noopener noreferrer" onclick="event.stopPropagation()">Download ↓</a>
-              <a href="https://github.com/DavidSerret/HPO" target="_blank" rel="noopener noreferrer" onclick="event.stopPropagation()">Repo ↗</a>
+              <a href="https://routr-rosy.vercel.app" target="_blank" rel="noopener noreferrer" onclick="event.stopPropagation()">Live ↗</a>
+              <a href="https://github.com/DavidSerret/routr" target="_blank" rel="noopener noreferrer" onclick="event.stopPropagation()">Repo ↗</a>
             </div>
             <svg class="chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg>
           </div>
@@ -721,15 +732,16 @@
         <div class="card-body">
           <div class="card-inner">
             <div class="card-screenshot">
-              <img src="screenshots/hpo-optimizer.png" alt="HPO Analyzer"
-                   onerror="this.parentElement.innerHTML='<div class=\'screenshot-ph\'><svg viewBox=\'0 0 24 24\' fill=\'none\' stroke=\'currentColor\' stroke-width=\'1.5\'><rect x=\'3\' y=\'3\' width=\'18\' height=\'18\' rx=\'2\'/><circle cx=\'8.5\' cy=\'8.5\' r=\'1.5\'/><polyline points=\'21 15 16 10 5 21\'/></svg><span>hpo-optimizer.png</span></div>'">
+              <img src="screenshots/routr-landing.png" alt="Routr"
+                   onerror="this.parentElement.innerHTML='<div class=\'screenshot-ph\'><svg viewBox=\'0 0 24 24\' fill=\'none\' stroke=\'currentColor\' stroke-width=\'1.5\'><rect x=\'3\' y=\'3\' width=\'18\' height=\'18\' rx=\'2\'/><circle cx=\'8.5\' cy=\'8.5\' r=\'1.5\'/><polyline points=\'21 15 16 10 5 21\'/></svg><span>routr-landing.png</span></div>'">
             </div>
             <div class="card-desc-area">
-              <p class="card-desc">Desktop tool built in collaboration with Danfoss to optimize industrial heat production.</p>
+              <p class="card-desc">Flight search reimagined — built on live data from the Duffel API.</p>
               <div class="card-features">
-                <div class="card-feature"><span class="fi">✦</span><span>Multi-parameter optimization: cost, CO₂ emissions, fuel efficiency</span></div>
-                <div class="card-feature"><span class="fi">✦</span><span>Winter / summer scenarios with configurable production units</span></div>
-                <div class="card-feature"><span class="fi">✦</span><span>Interactive charts with zoom, auto-scale and CSV export</span></div>
+                <div class="card-feature"><span class="fi">✦</span><span>Multi-airport search across origins and destinations simultaneously</span></div>
+                <div class="card-feature"><span class="fi">✦</span><span>Price calendar to shift dates and find cheaper fares</span></div>
+                <div class="card-feature"><span class="fi">✦</span><span>Advanced filters: stops, layover duration, cabin class, airlines</span></div>
+                <div class="card-feature"><span class="fi">✦</span><span>Redis caching to reduce latency and API cost</span></div>
               </div>
             </div>
           </div>
