@@ -71,7 +71,7 @@ const PROJECTS = [
   },
   {
     slug: 'ignisensing', name: 'Ignisensing Analytics', kind: 'Team', year: '2026',
-    summary: 'A fire history of Indonesia from 2003 to today, built from two generations of NASA satellites. NASA Space Apps Challenge 2026.',
+    summary: 'A fire history of Indonesia from 2003 to today, built from two generations of NASA satellites. Global Nominee in the NASA Space Apps Challenge 2026.',
     stack: ['Python', 'LightGBM', 'JavaScript', 'NASA FIRMS'],
     links: { 'Open the dashboard': 'https://ignisensing-analytics-web.vercel.app/', 'Code and README': 'https://github.com/DavidSerret/ignisensing-analytics' },
     shots: [
@@ -84,6 +84,7 @@ const PROJECTS = [
     text: [
       'The newer satellite sensor detects several times more fires than the old one, so a naive record shows a jump in 2012 that never happened. The team converted the old counts to the scale of the new ones.',
       'On that scale, fire activity in 2013 to 2025 was 31% lower than in 2003 to 2011. The raw numbers say it was 3.4 times higher.',
+      'The project was a Global Nominee of the NASA Space Apps Challenge 2026, one of the 10 chosen from 153 projects in Singapore.',
     ],
     part: 'Backend and the haze outlook: recent fires combined with wind and PM2.5 forecasts for Singapore and Kuala Lumpur.',
     features: ['Activity calendar, fire map and province watchlist', 'Any area you draw on the map updates every view', 'Typical annual error of 6.2% when tested on years the model had not seen'],
@@ -184,7 +185,7 @@ const PROJECTS = [
       { src: 'shots/skill-radar-quiz.jpg', alt: 'A question of the quiz', caption: 'One of the 25 questions.' },
       { src: 'shots/skill-radar-areas.jpg', alt: 'Strongest people in each area', caption: 'Who is strongest in each area.' },
     ],
-    text: ['I made it for our team at the NASA Space Apps Challenge 2026. Everyone answers 25 questions and the dashboard shows who is strongest in each of nine areas and when they are available.'],
+    text: ['I made it for our team at the Global Nominee in the NASA Space Apps Challenge 2026. Everyone answers 25 questions and the dashboard shows who is strongest in each of nine areas and when they are available.'],
     features: ['Radar chart for each person, and a comparison', 'Dashboard that updates on its own', 'Cards to copy as an image or text'],
   },
 ];
