@@ -48,23 +48,43 @@
   }
 
   function figure(s) {
-    const b = el('button', { className: 'shot', type: 'button', onclick: () => zoom(s) }, image(s));
+    const b = el('button', { className: 'shot', type: 'button', onclick: () => zoom(s, b) }, image(s));
     b.setAttribute('aria-label', 'Enlarge: ' + s.alt);
     return el('figure', {}, b, el('figcaption', {}, s.caption));
   }
 
-  function zoom(s) {
-    const back = document.activeElement;
-    const close = () => { box.remove(); document.removeEventListener('keydown', key); back.focus(); };
+  // Makes the change, and turns one picture into the other where the browser can.
+  function grow(from, to, change) {
+    if (!document.startViewTransition || matchMedia('(prefers-reduced-motion: reduce)').matches) return change();
+    const main = document.querySelector('.project > figure .shot');
+    if (main) main.style.viewTransitionName = 'none';
+    from.style.viewTransitionName = 'zoom';
+    const t = document.startViewTransition(() => {
+      from.style.viewTransitionName = '';
+      change();
+      to.style.viewTransitionName = 'zoom';
+    });
+    t.finished.finally(() => {
+      to.style.viewTransitionName = '';
+      if (main) main.style.viewTransitionName = '';
+    });
+  }
+
+  function zoom(s, back) {
+    const close = () => {
+      document.removeEventListener('keydown', key);
+      grow(box.querySelector('img'), small, () => { box.remove(); back.focus({ preventScroll: true }); });
+    };
     const key = e => { if (e.key === 'Escape') close(); };
     const x = el('button', { id: 'lightbox-close', type: 'button', onclick: close }, '✕');
     x.setAttribute('aria-label', 'Close');
     const box = el('div', { id: 'lightbox', className: 'open', onclick: e => { if (e.target === box) close(); } }, x, image(s));
     box.setAttribute('role', 'dialog');
     box.setAttribute('aria-modal', 'true');
-    document.body.append(box);
+    const small = back.querySelector('img');
+    grow(small, box.querySelector('img'), () => document.body.append(box));
     document.addEventListener('keydown', key);
-    x.focus();
+    requestAnimationFrame(() => x.focus());
   }
 
   // Returns to the previous page, at the same scroll position, when it is one of this site.

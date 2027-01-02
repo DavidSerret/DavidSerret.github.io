@@ -336,3 +336,48 @@ footer a:hover { color: var(--accent); }
 }
 
 #lightbox-close:hover { color: var(--text); }
+
+/* ── MOVEMENT ─────────────────────────────────── */
+
+.btn:active, .back:active, .tile:active .pic { transform: scale(0.97); }
+.btn, .back { transition: border-color 0.2s, color 0.2s, background-color 0.2s, transform 0.15s; }
+
+@media (prefers-reduced-motion: no-preference) {
+  @view-transition { navigation: auto; }
+}
+.project > figure .shot { view-transition-name: shot; }
+::view-transition-group(shot), ::view-transition-group(zoom) { animation-duration: 0.38s; animation-timing-function: cubic-bezier(0.3, 0.1, 0.15, 1); }
+::view-transition-group(shot) { overflow: hidden; border-radius: 10px; }
+::view-transition-old(shot), ::view-transition-new(shot), ::view-transition-old(zoom), ::view-transition-new(zoom) { width: 100%; height: 100%; object-fit: cover; object-position: top; }
+::view-transition-old(root), ::view-transition-new(root) { animation-duration: 0.25s; }
+
+/* Elements that move once, when they enter the screen */
+.motion .enter { --ease: cubic-bezier(0.2, 0.7, 0.2, 1); }
+.motion .enter:not(.feature) { opacity: 0; transform: translateY(28px); }
+.motion .enter.in:not(.feature) { opacity: 1; transform: none; transition: opacity 0.6s var(--ease) var(--delay, 0ms), transform 0.7s var(--ease) var(--delay, 0ms), color 0.2s; }
+.motion .stack-icons .enter:not(.in) { transform: translateY(14px) scale(0.6); }
+.motion .tile .logo { transform: scale(0.5); opacity: 0; transform-origin: top right; }
+.motion .tile.in .logo { transform: none; opacity: 1; transition: transform 0.5s cubic-bezier(0.3, 1.5, 0.5, 1) calc(var(--delay, 0ms) + 0.35s), opacity 0.25s calc(var(--delay, 0ms) + 0.35s); }
+.motion .enter.still, .motion .enter.still .logo { transition: none !important; }
+
+@media (min-width: 701px) {
+  .motion .feature .pic, .motion .feature > div { will-change: transform; }
+}
+@media (max-width: 700px) {
+  .motion .feature .pic { transform: perspective(900px) translateY(40px) rotateX(16deg) scale(0.92); opacity: 0; }
+  .motion .feature > div { transform: translateY(28px); opacity: 0; }
+  .motion .feature.in .pic { transform: none; opacity: 1; transition: transform 0.9s cubic-bezier(0.2, 0.7, 0.2, 1), opacity 0.5s; }
+  .motion .feature.in > div { transform: none; opacity: 1; transition: transform 0.7s cubic-bezier(0.2, 0.7, 0.2, 1) 0.18s, opacity 0.6s 0.18s; }
+  .motion .feature.still .pic, .motion .feature.still > div { transition: none !important; }
+}
+
+/* Header of the home page */
+.motion .avatar { animation: appear 0.9s cubic-bezier(0.2, 0.7, 0.2, 1) both; }
+.motion .hero-text h1 { animation: rise 0.8s cubic-bezier(0.2, 0.7, 0.2, 1) 0.12s both; }
+.motion .hero-text .role { animation: rise 0.8s cubic-bezier(0.2, 0.7, 0.2, 1) 0.24s both; }
+.motion .hero-text .loc span { animation: apart 0.9s cubic-bezier(0.2, 0.7, 0.2, 1) 0.4s both; }
+.motion .hero-text .loc span:first-child { --from: 60px; }
+.motion .hero-text .loc span:last-child { --from: -60px; }
+@keyframes appear { from { opacity: 0; transform: scale(0.7); } }
+@keyframes rise { from { opacity: 0; transform: translateY(24px); } }
+@keyframes apart { from { opacity: 0; transform: translateX(var(--from)); } }

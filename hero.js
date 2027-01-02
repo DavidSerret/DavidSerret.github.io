@@ -206,11 +206,11 @@ canvas.addEventListener('mousemove',e=>{const r=canvas.getBoundingClientRect(),d
 canvas.addEventListener('mousedown',()=>{mo[2]=mo[0];mo[3]=mo[1];});
 canvas.addEventListener('mouseup',()=>{mo[2]=0;mo[3]=0;});
 
-let fn=0,pp=false;
+let fn=0,pp=false,visible=false;
 function draw(){gl.bindVertexArray(vao);gl.drawArrays(gl.TRIANGLES,0,6);gl.bindVertexArray(null);}
 
 function render(ts){
-  if(!reduced)requestAnimationFrame(render);
+  if(!reduced){if(!visible)return;requestAnimationFrame(render);}
   const t=ts*.001;resize();
   const AC=pp?A1:A0,AP=pp?A0:A1;
 
@@ -223,12 +223,11 @@ function render(ts){
   pp=!pp;fn++;
 }
 
-reduced?render(0):requestAnimationFrame(render);
-
-const hero=canvas.closest('.hero');
-window.addEventListener('scroll',()=>{
-  const sy=window.scrollY,hh=hero?hero.offsetHeight:window.innerHeight;
-  if(sy<hh)canvas.style.transform=`translateY(${sy*.45}px)`;
-},{passive:true});
+if(reduced)render(0);
+else new IntersectionObserver(e=>{ // only draws while it is on the screen
+  const on=e[e.length-1].isIntersecting;
+  if(on&&!visible){visible=true;requestAnimationFrame(render);}
+  visible=on;
+}).observe(canvas.closest('.hero')||canvas);
 
 })();

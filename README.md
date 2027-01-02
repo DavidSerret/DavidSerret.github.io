@@ -21,6 +21,7 @@ The background of the home page is a ray-traced black hole that runs on the visi
 | [`projects.js`](projects.js) | All the projects. `featured: true` puts one at the top of the home page |
 | [`posts.js`](posts.js) | The writing page |
 | [`site.js`](site.js) | Builds the cards and the project pages from those two files |
+| [`motion.js`](motion.js) | Animations. Main projects follow the scroll, and the rest moves once when it enters the screen |
 | `projects/` | One small page per project, which only says which one to show |
 | `shots/` | Screenshots |
 | `logos/` | Logos of the companies some projects were made with |
